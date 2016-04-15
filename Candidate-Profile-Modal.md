@@ -1,0 +1,8 @@
+## Candidate Profile Modal
+Should access this modal when clicking on candidate name (when viewing candidates list). Should display the following:
+* **Candidate Name**
+* Profile **photo**
+* Link to **LinkedIn** profile
+* Areas of expertise / interest (from pre-determined list?)
+* **Resume**
+* *Other relevant links* (optional)
