@@ -24,8 +24,8 @@ As per candidate profile modal view:
 * **Candidate Name**
 * Profile **photo** url
 * url Link to **LinkedIn** profile
-* list of interests (from pre-determined list above)
-* List of roles applied for (each role an object including the status of the application)
+* list of interests (from pre-determined list above) **Array**
+* Roles applied to **Array** of **Objects** (each applied-role-object should include the status of the application)
 
 ### List of interests
 * Web Development
