@@ -6,6 +6,9 @@
   * Interested candidates
   * Number of applications
   * Selection process
+  * Interviewed candidates
+    * Mark candidate as successful
+    * Mark candidate as unsuccessful
 * Notifications
   * New candidate added
 * Schedule
