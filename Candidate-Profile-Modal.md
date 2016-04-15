@@ -7,4 +7,4 @@ Should access this modal when clicking on candidate name (when viewing candidate
 * List of roles applied for (?)
 
 ## Wireframe
-**TBD**
+![candidate](https://cloud.githubusercontent.com/assets/2573931/14569702/3c8a7564-0338-11e6-8b50-73f179612c34.png)
