@@ -1,5 +1,6 @@
 # Home Page
 * Navbar
+  * Logo
   * Candidates Login
   * Host Login
   * Worthwhile Admin Login
