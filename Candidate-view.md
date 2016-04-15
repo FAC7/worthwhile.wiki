@@ -1,5 +1,5 @@
-#Candidate View 
-* Search bar
+# Overview (Contents)
+* Search bar (filter the available roles by keyword)
 * Available roles
   * Location
   * Salary
