@@ -8,7 +8,7 @@ Each has:
 * List of items (roles / candidates), **presentational** component.
 
 ## Lists (candidates / roles)
-Lists themselves will be **presentational** components, potentially renderable with a collapse / expand UI. They shouldn't need props, as they will render multiple children based on (hardcoded) db data, passed down as props.
+Lists themselves will be **presentational** components, potentially renderable with a collapse/expand UI. They shouldn't need props, as they will render multiple children based on (hardcoded) db data, passed down to their children as props.
 
 ## List items
 List items will be **presentational** components, receiving **props** from the parent list.
