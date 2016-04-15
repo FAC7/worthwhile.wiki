@@ -13,13 +13,13 @@ Lists themselves will be **presentational** components, potentially renderable w
 ## List items
 List items will be **presentational** components, receiving **props** from the parent list.
 
-### Candidate List item (seen by hosts)
+#### Candidate List item (seen by hosts)
 The list appears for a specific role, showing the candidates that are interested (i.e. have applied).
 Render a Bootstrap table row with the following table data:
 * **Candidate name** w/ **Link** to profile (to open up modal)
 * **Profile photo**, **presentational** component getting props from parent(s)
 
-### Roles list item (seen by candidates) (different?)
+#### Roles list item (seen by candidates) (different?)
 Each item in the list of offered roles (candidates view) will be a **presentational** component taking *props*, with:
 * **Role name** (w/ Link to the role modal)
 * **Host name** (w/ Link to their website)
@@ -29,7 +29,7 @@ Each item in the list of offered roles (candidates view) will be a **presentatio
 * **# accepted candidates** (?)
 * Button to **apply** / or **view status** of application - **container** component
 
-### Roles list item (seen by hosts)
+#### Roles list item (seen by hosts)
 Each item in the list of offered roles (host view) will be a **presentational** component taking *props*, with:
 * **Role name** (w/ Link to the role modal)
 * **# of applicants**
@@ -40,28 +40,28 @@ Each item in the list of offered roles (host view) will be a **presentational** 
   * Update-candidate-status (Button?) (successful / interview / unsuccessful) - **container** component
 
 ## Recurring
-### Text+link to open modal
+#### Text+link to open modal
 **Simple Container** component - should take props (name) and return a name linked to a modal opening.
 
-### Edit/Add content Open modal button
+#### Edit/Add content Open modal button
 **Simple Container** component - should take props (text) and return a button for modal opening.
 
 ## Modals
-### Candidate profile modal
+#### Candidate profile modal
 **Presentational** component, needs *state*. Appears when clicking on candidate name (w/ link).
 
-### Role details modal
+#### Role details modal
 **Presentational** component, needs *state*. Appears when clicking on role title (w/ link).
 
-### Add role modal (?)
+#### Add role modal (?)
 **Container** component. Overlaid on host page, when clicking on 'add role' button.
 
-### Update role modal (?)
+#### Update role modal (?)
 **Container** component. Overlaid on host page, when clicking on 'update role' button.
 
 ## Navigation items
-### Navbar
+#### Navbar
 **Presentational** component, *no props*.
 
-### Footer
+#### Footer
 **Presentational** component, *no props*.
