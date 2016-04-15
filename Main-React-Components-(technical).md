@@ -27,7 +27,7 @@ Each item in the list of offered roles (candidates view) will be a **presentatio
 * **# of applicants**
 * **# available positions** (?)
 * **# accepted candidates** (?)
-* Button to apply / or Status of application - **container** component
+* Button to **apply** / or **view status** of application - **container** component
 
 ### Roles list item (seen by hosts)
 Each item in the list of offered roles (host view) will be a **presentational** component taking *props*, with:
