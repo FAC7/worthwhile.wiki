@@ -5,4 +5,4 @@
     * Add new role (html form, no action) (Modal)
   * View
     * View all candidates (?)
-    * View all roles (?)
+    * View all roles (same view as hosts?)
