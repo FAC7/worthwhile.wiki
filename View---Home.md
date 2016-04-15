@@ -4,8 +4,8 @@
   * About
 * Main
   * Jumbotron photo
-  * Candidates Login
-  * Host Login
+  * Candidates Login Button
+  * Host Login Button
 * Footer
   * Worthwhile Admin Login
   * Logo (Partners)
