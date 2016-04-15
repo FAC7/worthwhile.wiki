@@ -3,6 +3,7 @@
   * Logo (links to worthwhile home page)
   * About
 * Main
+  * Jumbotron photo
   * Candidates Login
   * Host Login
 * Footer
