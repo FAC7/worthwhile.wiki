@@ -25,7 +25,7 @@ As per candidate profile modal view:
 * Profile **photo** url
 * url Link to **LinkedIn** profile
 * list of interests (from pre-determined list above)
-* List of roles applied for
+* List of roles applied for (each role an object including the status of the application)
 
 ### List of interests
 * Web Development
