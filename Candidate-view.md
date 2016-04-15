@@ -1,9 +1,14 @@
 #Candidate View 
-* Available positions
+* Search bar
+* Available roles
+  * Location
+  * Salary
+  * Number of interested candidates
   * Host
   * Description
   * Requirements
   * Application deadline
+  * Tick field (interested)
 * Suggested hosts
   * Host profile
 * Notifications
