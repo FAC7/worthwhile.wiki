@@ -8,14 +8,8 @@
     * Host (w/ Link to their website)
     * Salary
     * Apply for role button
-    
-* Suggested hosts
-  * Host profile
-* Notifications
-  * New role available
-  * Application progress
-  * (Events)
-  * (News)
+* Notifications bar (??)
+  * Icons only
 
 ## Wireframe
 **TBD**
