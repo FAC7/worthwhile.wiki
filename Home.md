@@ -1,6 +1,6 @@
 ## Overview (Contents)
 * Navbar
-  * Logo
+  * Logo (links to worthwhile home page)
   * About
 * Main
   * Candidates Login
