@@ -5,6 +5,7 @@ Should access this modal when clicking on candidate name (when viewing candidate
 * Link to **LinkedIn** profile
 * Areas of expertise / interest (from pre-determined list?)
 * **Resume**
+* List of roles interested in (?)
 * *Other relevant links* (optional)
 
 ## Wireframe
