@@ -3,8 +3,8 @@
 Each has:
 * Search bar, **container** component (allows to filter jobs by keyword) (?);
 * Group of filter buttons, **container** component e.g.:
-  * *candidates*: successful, unsuccessful, in progress;
-  * *roles*: applied for, match my skills (non-applied for);
+  * *candidates* for a role (host view): successful, unsuccessful, in progress;
+  * *roles* (candidate view): applied for, match my skills (non-applied for);
 * List of items (roles / candidates), **presentational** component.
 
 ## Lists (candidates / roles)
