@@ -1,4 +1,4 @@
-## Candidate Profile Modal
+## Overview
 Should access this modal when clicking on candidate name (when viewing candidates list). Should display the following:
 * **Candidate Name**
 * Profile **photo**
@@ -6,3 +6,6 @@ Should access this modal when clicking on candidate name (when viewing candidate
 * Areas of expertise / interest (from pre-determined list?)
 * **Resume**
 * *Other relevant links* (optional)
+
+## Wireframe
+**TBD**
