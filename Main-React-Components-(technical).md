@@ -27,16 +27,24 @@ Each item in the list of offered roles (candidates view) will be a **presentatio
 * **# of applicants**
 * **# available positions** (?)
 * **# accepted candidates** (?)
-* Button to apply / or Status of application
+* Button to apply / or Status of application - **container** component
 
-## Roles list item (seen by hosts)
+### Roles list item (seen by hosts)
 Each item in the list of offered roles (host view) will be a **presentational** component taking *props*, with:
 * **Role name** (w/ Link to the role modal)
 * **# of applicants**
 * **# available positions** (?)
 * **# accepted candidates** (?)
 * List of candidates interested, each with
-  * Name(options to mark them as successful / unsuccessful)
+  * Name (w/ link to open modal with profile) - **presentational**
+  * Update-candidate-status (Button?) (successful / interview / unsuccessful) - **container** component
+
+## Recurring
+### Text+link to open modal
+**Simple Container** component - should take props (name) and return a name linked to a modal opening.
+
+### Edit/Add content Open modal button
+**Simple Container** component - should take props (text) and return a button for modal opening.
 
 ## Modals
 ### Candidate profile modal
