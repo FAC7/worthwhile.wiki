@@ -9,3 +9,6 @@ Should access this modal when clicking on candidate name (when viewing candidate
 
 ## Wireframe
 **TBD**
+
+## Post-Hackathon
+* Resume from linkedIn (JSON format??)
