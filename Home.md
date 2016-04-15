@@ -1,9 +1,11 @@
 # Home Page
 * Navbar
   * Logo
+  * About
+* Main
   * Candidates Login
   * Host Login
+* Footer
   * Worthwhile Admin Login
-* Welcome to Worthwhile Portal
-  * Logo
-  * Description about portal / link to program 
+  * Logo (Partners)
+  * Links (Description about portal / link to program ?)
