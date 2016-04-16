@@ -1,3 +1,13 @@
+## Collapsible
+For **hostView**:
+* Applied
+* Interviewed
+* Accepted
+
+For **candidateView**:
+* OpenRoles
+* AppliedTo
+
 ## Filterable list
 **Presentational** component, needs *state*.
 Each has:
